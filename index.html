@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speed Math — Multiplication Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Speed Math</h1>
+    <p class="subtitle">Multiplication Practice</p>
+
+    <div class="mode-selector" id="mode-selector">
+      <label class="mode-option">
+        <input type="radio" name="mode" value="1x2">
+        1×2
+      </label>
+      <label class="mode-option">
+        <input type="radio" name="mode" value="2x2">
+        2×2
+      </label>
+      <label class="mode-option">
+        <input type="radio" name="mode" value="3x2">
+        3×2
+      </label>
+      <label class="mode-option">
+        <input type="radio" name="mode" value="mixed" checked>
+        Mixed
+      </label>
+    </div>
+
+    <div class="problem" id="problem">
+      <span id="operand-a">--</span>
+      <span class="operator">×</span>
+      <span id="operand-b">--</span>
+      <span class="equals">=</span>
+      <input type="number" id="answer" inputmode="numeric" autocomplete="off" autofocus>
+    </div>
+
+    <div class="actions">
+      <button id="submit-btn">Submit</button>
+      <button id="skip-btn" class="secondary-action">Skip</button>
+    </div>
+
+    <p class="feedback" id="feedback"></p>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">Solved</span>
+        <span class="stat-value" id="stat-count">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Accuracy</span>
+        <span class="stat-value" id="stat-accuracy">--</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Last time</span>
+        <span class="stat-value" id="stat-last">--</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Avg time</span>
+        <span class="stat-value" id="stat-avg">--</span>
+      </div>
+    </div>
+
+    <button id="reset-btn" class="secondary">Reset stats</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
